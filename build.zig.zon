@@ -4,13 +4,9 @@
     .fingerprint = 0x35591db65d062b63,
     .minimum_zig_version = "0.16.0",
     .dependencies = .{
-        .r4os_sdk = .{
-            .url = "https://github.com/R4OSDev/r4os-sdk/archive/09dfbac633e9132a2f85ae77536a7d66106266c3.tar.gz",
-            .hash = "r4os_sdk-0.64.242-NnPzAmrkGgJkR_UOsahhLRMDGzcKF_os0tGM1fjv5f_X",
-        },
         .r4os_libraries = .{
-            .url = "https://github.com/R4OSDev/r4os-libraries/archive/57137624f1f2951ef28f454bc48cbc990d322742.tar.gz",
-            .hash = "r4os_libraries-0.64.77-dH4fNcjUewNNHtU6yMo4v8WsgJ61A87u74qMVKhvRPrK",
+            .url = "https://github.com/R4OSDev/r4os-libraries/archive/7ae9d945c857ab5ea09a5557b13da16d8225d234.tar.gz",
+            .hash = "r4os_libraries-0.64.78-dH4fNX3KewObs7b21MDta_6Xi-AJT7Yp2PqErDj6mcEc",
         },
     },
     .paths = .{
